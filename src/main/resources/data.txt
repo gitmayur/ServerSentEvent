@@ -1,0 +1,120 @@
+- How to create our own thread pool in java
+- what is join point and cut point in spring boot AOP
+- Entity Graph use
+- Comutable
+- Multithreading use.
+- How design notification in microservices.
+- HandlerIntersectrs and filters
+- Usages of gateway
+- How to autoscale Microservices
+- @Async internal working
+- Exception in optional
+- How to handle Security in java
+- How auto scaling works?
+- Zero-Downtime Deployments for Microservices(Blue Green deployment)
+- How to handle microservice API call in way that call always goto nearer server.
+- Dead leater Queue or tipoc.
+- How to handle @Transactional in microservice
+- What is the limitation of Java 8 stream where we have to use collections.
+- Can we modify collection if you are using stream.
+- Using Executer framework I am submmiting 5 Threads similtaniouly how to maintain sequesnce in output
+- How to notify partner system if any db entry added in to table.
+- How auto scale consumer if there are 1 million messages received in kafka
+- What thing we have to do if upoading very large CSV file in to spring boot to insert in database.
+- How We can serch some thing in kafka store?
+- How to migrate data from one db to another DB. oane is otacle another is Postgres Sql. Both are in diffirent envirnment. We have to manage transanctional, rolback as well.
+- How scheduler works in multi pod application. Same about springboot listner Onstart of application.
+- Ways to nofiy another application if any updates in to database table. Webhooks, db update events.
+- How to update cache if changes in master table.
+- How dupcheck is working is your current project. where you are storing entries.
+- What if cache went down and you have lost all data. how you are handling this in your project.
+- Use of API Gateway.
+- How to handle requirement like we have user types Premium, paid and free user. For Premium user 100 requests are allowed, Paid user 50 and free user 10 request per minutes.Suggest multiple ways to do it.
+- How to mask sencetive data in logs
+- What are things you have to cover if you are doing integration testing for distributed system.
+- What is reactive programming? How internal work reactive programing?
+- Error code 429.
+- Sidecar design pattern
+- What is cherry pick
+- How to update cred in the microservcei with out down time
+- How to create your own custom map?
+- What is mtls. How does handshake take place?
+
+------------------------------
+You have Joined a new scrum team as lead. You have to modify search feature of employee managment system.
+Database Oracle  100 mil records
+Back end : spring boot application
+UI: React JS.
+
+Suggest short and short term solution to improve search performance microservices.
+
+-------------EPAM-------------
+Online University National University of city X is one of the largest universities in the country is looking to expand it's operation at global online level.
+The mission is to provide capability for internal and external (online) students to participate in Computer Science courses.
+To improve education experience there is a need to provide access to high quality materials like video, articles, books and to automate grading process
+of solutions submitted by students to given problems from the course. National University of city X is opened to recommendations on system design to f
+ulfil the high-level objective of creating a platform in a cost efficient manner.
+Online exammination also we have cover
+Solution desing for Microservices
+------
+-What Type of users- Stusdent, instructor and admin
+-Live or recorded both sessions
+-Accessiblity - through web Browser on Laptop and Mobiles
+-Language: Multi language support
+-Is it an independent paltform: Independant platform
+-User load or peak : for large number of students arroung 2 Lakhs pluse and I will increase year by year
+
+-----------------------------------------
+List with strings.
+Need to sort list by stirng size highest to lowest
+need to write code in lamda methods instade of main method
+using java steram API
+
+-------------------------------------------
+
+Given a list and a number N, you want to:
+Extract all sublists that start and end with N
+Among those, find:
+The shortest sublist
+The longest sublist
+---
+💡 Example input
+lst = [3, 1, 2, 3, 4, 3, 5, 3, 6, 3, 7]
+N = 3
+All valid sublists: [[3, 1, 2, 3], [3, 4, 3], [3, 5, 3]]
+Shortest valid sublist: [3, 4, 3]
+Longest valid sublist: [3, 1, 2, 3]
+
+Java 8 stream API
+
+---------------------------------------------
+Eomployee class
+Id, Name, salary
+
+Collection Map consist id and employee details
+Get employe who has second highset value . If two people hase same sal then display both records
+Using Java 8 stream API input is map.
+
+ List<Double> salaries= empMap.values().stream().map(Employee:: getSalary).distinct().sorted(Comparator.reverseOrder())
+    .collect(Collection.toList());
+
+    double secondHighestSal= salaries.get(1);
+    empMap.values().stream().filter(e -> e.getSalary() == secondHighestSal).forEach(System.out::printLn);
+---------------------------------------------
+
+
+----------------------------------------------------------------------------------------------------
+
+1. Start advertise it to exactly N people on social media.
+2. 1st day half of the people liked and shared with their 3 friends.
+3. 2nd day half of the people liked it shared with their 3 friends.
+4. 3rd day half of the people liked it shared with their 3 friends.
+Now for a given day
+	1. Find out total Like of the advertisement.
+	2. Find out total share of the advertisement.
+   Example: Start advertise it to 5 people. 3rd day what would be the total like and share?
+            Input 5, 3
+
+Java progrram
+
+------------------------------------------------------------------------------------------------------
